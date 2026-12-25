@@ -1,0 +1,15 @@
+{
+  "name": "verwaltung.ayvo-home.eu",
+  "files": {
+    "/": "verwaltung.html",
+    "/verwaltung": "verwaltung.html",
+    "/apple-touch-icon.png": "assets/apple-touch-icon.png",
+    "/favicon.png": "assets/ayvo.png",
+    "/app.css": "app.css",
+    "/verwaltung.css": "verwaltung.css",
+    "/verwaltung.js": "verwaltung.js",
+    "/logo.png": "assets/mark.png",
+    "/figtree.woff2": "assets/figtree.woff2",
+    "/ayvo-standard.woff2": "assets/ayvo-standard.woff2"
+  }
+}
